@@ -4,11 +4,18 @@
   "sticker_packs": [
       {
          "identifier":"christmasas1",
-         "name":"Christmas",
+         "name":"Christmas (1)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"8"
-      },   
+      },
+      {
+         "identifier":"christmasas2",
+         "name":"Christmas (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },  
       {
          "identifier":"goodmorningas1",
          "name":"Good Morning",
