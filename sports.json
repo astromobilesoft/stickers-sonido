@@ -2,5 +2,19 @@
    "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.sonidos",
    "ios_app_store_link":"",
    "sticker_packs":[
+      {
+         "identifier":"clausura2026sa1",
+         "name":"River Campeón",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },   
+      {
+         "identifier":"golesriver2026as1",
+         "name":"Goles River",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      }      
    ]
 }
