@@ -3,6 +3,20 @@
   "ios_app_store_link": "",
   "sticker_packs": [
       {
+         "identifier":"goodmorningas2",
+         "name":"Good Morning (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"4"
+      },
+      {
+         "identifier":"flagusaas1",
+         "name":"Flag USA",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },
+      {
          "identifier":"christmasas1",
          "name":"Christmas (1)",
          "animated_sticker_pack":true,
@@ -18,7 +32,7 @@
       },  
       {
          "identifier":"goodmorningas1",
-         "name":"Good Morning",
+         "name":"Good Morning (1)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"6"
