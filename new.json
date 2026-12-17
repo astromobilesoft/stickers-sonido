@@ -3,6 +3,20 @@
   "ios_app_store_link": "",
   "sticker_packs": [
       {
+         "identifier":"catsas2",
+         "name":"Cats (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
+         "identifier":"Dogsas1",
+         "name":"Dogs",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
          "identifier":"goodmorningas2",
          "name":"Good Morning (2)",
          "animated_sticker_pack":true,

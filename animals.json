@@ -2,6 +2,20 @@
   "android_play_store_link":"https://play.google.com/store/apps/details?id=com.astromobile.stickers.sonidos", 
   "ios_app_store_link": "",
   "sticker_packs": [
+     {
+         "identifier":"catsas2",
+         "name":"Cats (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
+      {
+         "identifier":"Dogsas1",
+         "name":"Dogs",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },
       {
          "identifier":"catsas1",
          "name":"Cats",
