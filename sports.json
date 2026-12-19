@@ -3,8 +3,15 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"clausura2026sa2",
+         "name":"River Campeón (2)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"9"
+      },  
+      {
          "identifier":"clausura2026sa1",
-         "name":"River Campeón",
+         "name":"River Campeón (1)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"5"
