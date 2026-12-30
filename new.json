@@ -3,6 +3,20 @@
   "ios_app_store_link": "",
   "sticker_packs": [
       {
+         "identifier":"dragonballas1",
+         "name":"Dragon Ball Z Sound 1",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,
+         "stickers":"6"
+      },
+      {
+         "identifier":"dragonballas2",
+         "name":"Dragon Ball Z Sound 2",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,
+         "stickers":"6"
+      },   
+      {
          "identifier":"anonuevo27as1",
          "name":"Año Nuevo 2027 (1)",
          "animated_sticker_pack":true,
