@@ -24,6 +24,13 @@
          "stickers":"6"
       },
       {
+         "identifier":"anonuevo27as3",
+         "name":"Año Nuevo 2027 (3)",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
+      },       
+      {
          "identifier":"christmasas1",
          "name":"Christmas (1)",
          "animated_sticker_pack":true,
