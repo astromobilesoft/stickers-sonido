@@ -3,15 +3,22 @@
   "ios_app_store_link": "",
   "sticker_packs": [
       {
+         "identifier":"dragonballas3",
+         "name":"Dragon Ball Christmas",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,
+         "stickers":"6"
+      },   
+      {
          "identifier":"dragonballas1",
-         "name":"Dragon Ball Z Sound 1",
+         "name":"Dragon Ball Z (1)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,
          "stickers":"6"
       },
       {
          "identifier":"dragonballas2",
-         "name":"Dragon Ball Z Sound 2",
+         "name":"Dragon Ball Z (2)",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,
          "stickers":"6"
